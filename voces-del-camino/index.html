@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120807">
+  <title>Voces del Camino - Programa 2026</title>
+  <meta name="description" content="Programa de Voces del Camino - Historias en movimiento.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Voces del Camino - Programa 2026">
+  <meta property="og:description" content="Historias en movimiento.">
+  <meta property="og:url" content="https://voces-del-camino-2026.netlify.app/">
+  <meta property="og:image" content="https://voces-del-camino-2026.netlify.app/pagina-1.jpg">
+  <meta property="og:image:secure_url" content="https://voces-del-camino-2026.netlify.app/pagina-1.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="843">
+  <meta property="og:image:height" content="1193">
+  <meta property="og:image:alt" content="Voces del Camino - Programa 2026">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Voces del Camino - Programa 2026">
+  <meta name="twitter:description" content="Historias en movimiento.">
+  <meta name="twitter:image" content="https://voces-del-camino-2026.netlify.app/pagina-1.jpg">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html { background: #120807; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background: #120807;
+      color: #f9ede7;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 58px;
+      padding: 10px max(16px, calc((100vw - 720px) / 2));
+      background: rgba(18, 8, 7, .94);
+      border-bottom: 1px solid rgba(242, 104, 55, .35);
+    }
+    .title { font-size: 15px; font-weight: 700; letter-spacing: 0; }
+    .download {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 8px 12px;
+      border: 1px solid #ee713a;
+      border-radius: 4px;
+      color: #fff8f4;
+      background: #8f2d17;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    main {
+      width: min(100%, 720px);
+      margin: 0 auto;
+      padding: 16px 0 24px;
+    }
+    .viewer {
+      width: 100%;
+      overflow: hidden;
+      background: #080303;
+      touch-action: pan-y;
+      user-select: none;
+    }
+    .track {
+      display: flex;
+      width: 600%;
+      transition: transform .28s ease;
+      will-change: transform;
+    }
+    .slide {
+      flex: 0 0 16.6666667%;
+      display: grid;
+      place-items: center;
+      background: #080303;
+    }
+    .slide img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: calc(100vh - 154px);
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 52px;
+      padding: 10px 16px 0;
+    }
+    .arrow {
+      width: 40px;
+      height: 36px;
+      padding: 0;
+      border: 1px solid #8f2d17;
+      border-radius: 4px;
+      color: #fff;
+      background: #35110b;
+      font-size: 28px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .arrow:focus-visible,
+    .dot:focus-visible,
+    .download:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 3px;
+    }
+    .counter { min-width: 42px; text-align: center; font-size: 14px; }
+    .dots { display: flex; gap: 8px; }
+    .dot {
+      width: 10px;
+      height: 10px;
+      padding: 0;
+      border: 1px solid #f29a70;
+      border-radius: 50%;
+      background: transparent;
+      cursor: pointer;
+    }
+    .dot[aria-current="true"] { background: #f2743c; }
+    @media (min-width: 800px) {
+      body { padding: 0 0 24px; }
+      main { box-shadow: 0 0 36px rgba(0, 0, 0, .5); }
+    }
+    @media (max-width: 460px) {
+      .title { font-size: 13px; }
+      .topbar { gap: 8px; }
+      .download { font-size: 13px; padding: 7px 10px; }
+      main { padding-top: 0; }
+      .slide img { max-height: calc(100vh - 116px); }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <span class="title">Voces del Camino - Programa 2026</span>
+    <a class="download" href="programa-voces-del-camino.pdf" download>Descargar PDF</a>
+  </header>
+  <main aria-label="Programa de Voces del Camino">
+    <section class="viewer" aria-roledescription="carousel" aria-label="Páginas del programa">
+      <div class="track">
+        <div class="slide"><img src="pagina-1.jpg" alt="Página 1 del programa Voces del Camino" fetchpriority="high"></div>
+        <div class="slide"><img src="pagina-2.jpg" alt="Página 2 del programa Voces del Camino" loading="lazy"></div>
+        <div class="slide"><img src="pagina-3.jpg" alt="Página 3 del programa Voces del Camino" loading="lazy"></div>
+        <div class="slide"><img src="pagina-4.jpg" alt="Página 4 del programa Voces del Camino" loading="lazy"></div>
+        <div class="slide"><img src="pagina-5.jpg" alt="Página 5 del programa Voces del Camino" loading="lazy"></div>
+        <div class="slide"><img src="pagina-6.jpg" alt="Página 6 del programa Voces del Camino" loading="lazy"></div>
+      </div>
+    </section>
+    <div class="controls">
+      <button class="arrow prev" type="button" aria-label="Página anterior">&#8249;</button>
+      <span class="counter" aria-live="polite">1 de 6</span>
+      <div class="dots" aria-label="Elegir página">
+        <button class="dot" type="button" aria-label="Ir a página 1" aria-current="true"></button>
+        <button class="dot" type="button" aria-label="Ir a página 2" aria-current="false"></button>
+        <button class="dot" type="button" aria-label="Ir a página 3" aria-current="false"></button>
+        <button class="dot" type="button" aria-label="Ir a página 4" aria-current="false"></button>
+        <button class="dot" type="button" aria-label="Ir a página 5" aria-current="false"></button>
+        <button class="dot" type="button" aria-label="Ir a página 6" aria-current="false"></button>
+      </div>
+      <button class="arrow next" type="button" aria-label="Página siguiente">&#8250;</button>
+    </div>
+  </main>
+  <form name="descargas-programa" method="POST" data-netlify="true" hidden>
+    <input type="hidden" name="form-name" value="descargas-programa">
+    <input type="hidden" name="origen" value="">
+  </form>
+  <script>
+    const download = document.querySelector(".download");
+    download.addEventListener("click", async (event) => {
+      event.preventDefault();
+      const origin = new URLSearchParams(location.search).get("origen") === "qr" ? "qr" : "enlace";
+      try {
+        await fetch("/", {
+          method: "POST",
+          headers: { "Content-Type": "application/x-www-form-urlencoded" },
+          body: new URLSearchParams({ "form-name": "descargas-programa", origen: origin })
+        });
+      } catch (error) {
+        console.warn("No se pudo registrar la descarga.");
+      }
+      const link = document.createElement("a");
+      link.href = download.href;
+      link.download = "programa-voces-del-camino.pdf";
+      document.body.append(link);
+      link.click();
+      link.remove();
+    });
+    const track = document.querySelector(".track");
+    const viewer = document.querySelector(".viewer");
+    const dots = [...document.querySelectorAll(".dot")];
+    const counter = document.querySelector(".counter");
+    let page = 0;
+    let startX = 0;
+
+    function showPage(nextPage) {
+      page = (nextPage + 6) % 6;
+      track.style.transform = `translateX(-${page * (100 / 6)}%)`;
+      counter.textContent = `${page + 1} de 6`;
+      dots.forEach((dot, index) => dot.setAttribute("aria-current", String(index === page)));
+    }
+
+    document.querySelector(".prev").addEventListener("click", () => showPage(page - 1));
+    document.querySelector(".next").addEventListener("click", () => showPage(page + 1));
+    dots.forEach((dot, index) => dot.addEventListener("click", () => showPage(index)));
+    viewer.addEventListener("pointerdown", (event) => { startX = event.clientX; });
+    viewer.addEventListener("pointerup", (event) => {
+      const distance = event.clientX - startX;
+      if (Math.abs(distance) > 40) showPage(page + (distance < 0 ? 1 : -1));
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") showPage(page - 1);
+      if (event.key === "ArrowRight") showPage(page + 1);
+    });
+  </script>
+</body>
+</html>
